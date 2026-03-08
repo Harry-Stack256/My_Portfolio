@@ -8,6 +8,7 @@ async function fetchProjects() {
 
         // Clear the "Loading" text
         projectGrid.innerHTML = '';
+        console.log(repos); // Log the repos to check their structure
 
         repos.forEach(repo => {
             // Create a "Card" for each repo

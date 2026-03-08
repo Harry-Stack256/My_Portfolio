@@ -1,6 +1,6 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #eceaea;
+    background-color: #d3c8c850;
     margin: 0;
     padding: 20px;
     text-align: center;
@@ -21,6 +21,24 @@ body {
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     transition: transform 0.2s;
+}
+#nav-bar ul {
+  display: flex;
+  
+   
+    list-style-type:none;
+    padding:0px 20px 0px 20px;
+    margin:0px;
+    gap: 300px;
+}
+#nav-bar{
+   
+    margin: 0px 0px 20px 0px ;
+}
+#nav-bar ul li a {
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
 }
 
 .project-card:hover {
